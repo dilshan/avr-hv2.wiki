@@ -19,4 +19,8 @@ Both top and bottom views of the PCB are illustrated below:
 
 **Top view:**
 
+![PCB Top View](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-pcb-top.jpg)
+
 **Bottom view:**
+
+![PCB Top View](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-pcb-bottom.jpg)
