@@ -13,7 +13,7 @@ Before connecting the AVR-HV2 shield, make sure to load the [Arduino sketch](htt
 
 ![Arduino board with shield](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-arduino-shield.jpg)
 
-After loading the sketch, disconnect the board from the PC and install the AVR-HV2 shield into the Arduino Mega board. As a next step connect 12V power supply unit and USB cable into the Arduino board.
+After loading the sketch, disconnect the board from the PC and install the AVR-HV2 shield into the Arduino Mega board. As a next step, connect 12V power supply unit and USB cable into the Arduino board.
 
 ![Arduino connections](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/arduino-mega-connections.jpg)
 
