@@ -19,3 +19,5 @@ In addition to the above components following parts are needed to test the AVR-H
 - [Arduino Mega 2560 board](https://www.arduino.cc/en/Main/ArduinoBoardMega2560)
 - [12V 1A power supply](https://www.adafruit.com/product/798)
 - [USB 2.0 Type A/B cable](https://www.adafruit.com/product/62)
+
+For _Q1_, _Q2_, _Q3_ and, _Q4_, use any matching NPN/PNP transistor pairs. During the prototyping stages, we successfully test this programmer with commonly available general-purpose NPN/PNP transistor pairs such as 2N3904 and 2N3906, BC547 and BC557, etc.
