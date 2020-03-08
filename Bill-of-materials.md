@@ -13,3 +13,9 @@ The following tables contain components needed to assemble the AVR High Voltage 
 | J1                   | 1×8 way 2.5mm Pin Header                   | 1        | Yellow color  |
 | J2                   | 2×6 way 2.5mm Pin Header                   | 1        | Black color   |
 |                      | 1×40 way 2.5mm Pin Header                  | 1        | Black color   |
+
+In addition to the above components following parts are needed to test the AVR-HV2 programmer:
+
+- [Arduino Mega 2560 board](https://www.arduino.cc/en/Main/ArduinoBoardMega2560)
+- [12V 1A power supply](https://www.adafruit.com/product/798)
+- [USB 2.0 Type A/B cable](https://www.adafruit.com/product/62)
