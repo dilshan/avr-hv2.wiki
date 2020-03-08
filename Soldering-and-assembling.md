@@ -11,6 +11,6 @@ To overcome soldering difficulties this project uses standard, through-hole type
 
 Before connecting the AVR-HV2 shield, make sure to load the [Arduino sketch](https://github.com/dilshan/avr-hv2/blob/master/firmware/hvprog2-firmware/hvprog2-firmware.ino) into the board. [Arduino IDE version 1.8](https://www.arduino.cc/en/Main/Software), or a newer version can be used to transfer a _sketch_ into the board. 
 
-After loading the sketch, disconnect the board from the PC and install the AVR-HV2 shield into the Arduino Mega board. As a next step connect 12V power supply unit and USB cable into the Arduino board.
-
 ![Arduino board with shield](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-arduino-shield.jpg)
+
+After loading the sketch, disconnect the board from the PC and install the AVR-HV2 shield into the Arduino Mega board. As a next step connect 12V power supply unit and USB cable into the Arduino board.
