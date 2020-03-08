@@ -14,3 +14,5 @@ The parameters which we used to manufacture the PCB is in the below table:
 | PCB solder mask  | Blue             |
 
 PCB of this project is fabricated by [PCBWay](https://www.pcbway.com/). The original version of this PCB is available to order at the PCBWay project directory. 
+
+Both top and bottom views of the PCB are illustrated below:
