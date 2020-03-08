@@ -9,4 +9,4 @@ To overcome soldering difficulties this project uses standard, through-hole type
 
 ## Preparing Arduino Mega 2560 board
 
-Before connecting the AVR-HV2 shield, make sure to load the [Arduino sketch](https://github.com/dilshan/avr-hv2/blob/master/firmware/hvprog2-firmware/hvprog2-firmware.ino) into the board. [Arduino IDE version 1.8](https://www.arduino.cc/en/Main/Software), or a newer version can be used to transfer a sketch into the board. 
+Before connecting the AVR-HV2 shield, make sure to load the [Arduino sketch](https://github.com/dilshan/avr-hv2/blob/master/firmware/hvprog2-firmware/hvprog2-firmware.ino) into the board. [Arduino IDE version 1.8](https://www.arduino.cc/en/Main/Software), or a newer version can be used to transfer a _sketch_ into the board. 
