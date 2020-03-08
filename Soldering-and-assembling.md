@@ -17,4 +17,4 @@ After loading the sketch, disconnect the board from the PC and install the AVR-H
 
 ![Arduino connections](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/arduino-mega-connections.jpg)
 
-Once the power is applied, wait for 10 - 15 seconds to boot the firmware. Also, before using the programmer, close the _Arduino IDE_ to release the COM port. 
+Once the power is applied, wait for 10 - 15 seconds to boot the firmware. Also, before using the programmer, close the _Arduino IDE_ to release the allocated COM port. 
