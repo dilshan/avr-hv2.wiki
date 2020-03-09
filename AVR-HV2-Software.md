@@ -20,3 +20,18 @@ When specifying the device path make sure to insert the full device path as foll
 
 `/dev/ttyACM0`
 
+After specifying the path, press the "_Connect_" button to establish a connection with the programmer. Usually, the software may need several seconds to discover the communication link. 
+
+After a successful connection, the following messages should appear in the log section:
+
+      Connecting with the AVR High Voltage Programmer...
+      Received acknowledgement from the programmer
+
+If the connection is not establishing, retry to connect with one of the following steps:
+
+- Disconnect the programmer and connect it again.
+- Verify that the Arduino IDE is properly closed.
+- Check the application and port permissions.
+- Use good quality USB 2.0 cable.
+
+To disconnect the session press the "_Disconnect_" button.
