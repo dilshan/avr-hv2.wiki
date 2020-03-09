@@ -2,13 +2,24 @@ Except for Arduino interfacing pins, all the other I/O terminals of AVR-HV2 prog
 
 ![Components of the PCB](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-component.jpg)
 
-1. 28-Pin DIP socket
+1. [28-Pin DIP socket](#dip-sockets)
 2. Data terminals
 3. Busy indicator
 4. Control terminals
-5. 40-Pin DIP socket
+5. [40-Pin DIP socket](#dip-sockets)
 
 ## DIP sockets
 
-Both 28-Pin (1) and 40-Pin (5) DIP sockets can be used to connect AVR MCU into the programmer. Based on the requirements both of these sockets can be replaced with ZIF sockets, 2.54mm DIL IC sockets or with female headers.
+Both 28-Pin (_1_) and 40-Pin (_5_) DIP sockets can be used to connect AVR MCU into the programmer. Based on the requirements both of these sockets can be replaced with [ZIF sockets](https://www.adafruit.com/product/383), [2.54mm DIL IC sockets](https://www.adafruit.com/product/2207) or with [female headers](https://www.adafruit.com/product/4160).
+
+When attaching the AVR MCUs, always connect **only one chip to the programmer**. This programmer is not supported for gang (multiple devices) programming. 
+
+## Data and control terminals
+
+These external connections can be used to program the AVR MCUs with different packaging. 
+
+_J1_ - Data terminal (_2_), is an 8bit bidirectional data bus and this bus is denoted as _DATA_ in datasheets.
+
+_J2_ - Control terminal (_4_), contains I/O pins which are used for high voltage parallel programming. 
+
 
