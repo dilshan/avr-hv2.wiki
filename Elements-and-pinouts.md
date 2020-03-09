@@ -26,4 +26,6 @@ For example, if you plan to program the ATmega32 externally, then the wiring arr
 
 ![HV2 wiring layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_schem.jpg)
 
-![HV2 breadboard layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_bb.jpg)
+**Breadboard view:**
+
+![HV2 breadboard layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_bb2.jpg)
