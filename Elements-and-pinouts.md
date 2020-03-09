@@ -3,9 +3,9 @@ Except for Arduino interfacing pins, all the other I/O terminals of AVR-HV2 prog
 ![Components of the PCB](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-component.jpg)
 
 1. [28-Pin DIP socket](#dip-sockets)
-2. Data terminals
+2. [Data terminals](#data-and-control-terminals)
 3. Busy indicator
-4. Control terminals
+4. [Control terminals](#data-and-control-terminals)
 5. [40-Pin DIP socket](#dip-sockets)
 
 ## DIP sockets
@@ -32,4 +32,4 @@ For example, to program the ATmega32 externally, the wiring arrangement from _J1
 
 ![HV2 breadboard layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_bb2.jpg)
 
-**Warning:** Never use J1 and J2 terminals to program or read MCUs in-circuit. This programmer applies a high voltage to program the MCUs and in-circuit programming may damage the circuit board or programmer. 
+**Warning:** Never use J1 and J2 terminals to program or read MCUs in-circuit. This programmer applies a high voltage to program the MCUs, and in-circuit programming may damage the circuit board or programmer. 
