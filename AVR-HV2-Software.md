@@ -35,3 +35,11 @@ If the connection is not establishing, retry to connect with one of the followin
 - Use good quality USB 2.0 cable.
 
 To disconnect the session press the "_Disconnect_" button.
+
+## Getting the firmware version
+
+The firmware version of the programmer can be obtained by pressing the "Programmer Version" button. The version details appear in the log section of the programmer.
+
+      Connecting with the AVR High Voltage Programmer...
+      Received acknowledgement from the programmer
+      Version: 01.00.00
