@@ -24,6 +24,8 @@ _J2_ - Control terminal (_4_), contains I/O pins which are used for high voltage
 
 For example, if you plan to program the ATmega32 externally, then the wiring arrangement from _J1_ (_2_) and _J2_ (_4_) terminals must be similar to this:
 
+**Wiring layout:**
+
 ![HV2 wiring layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_schem.jpg)
 
 **Breadboard view:**
