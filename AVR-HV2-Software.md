@@ -43,3 +43,5 @@ The firmware version of the programmer can be obtained by pressing the "Programm
       Connecting with the AVR High Voltage Programmer...
       Received acknowledgement from the programmer
       Version: 01.00.00
+
+## Reading the chip signature
