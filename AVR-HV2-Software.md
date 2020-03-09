@@ -52,4 +52,4 @@ To read the chip signature, press the "Chip Signature" button. The signature obt
       Received acknowledgement from the programmer
       Chip signature: 1e9403 - ATmega16A
 
-For the known chips the configuration profile is automatically loaded into the system. 
+For the [known chips](https://github.com/dilshan/avr-hv2/blob/master/driver/hvprog2/bin/avr-profile.conf) the configuration profile is automatically loaded into the system. 
