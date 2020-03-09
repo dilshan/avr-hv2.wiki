@@ -34,4 +34,4 @@ For example, to program the ATmega32 externally, the wiring arrangement from _J1
 
 The wiring layout is different for each microcontroller. For more details refer "_Memory Programming_" or "_Parallel Programming_" sections of the MCU datasheet.
 
-**Warning:** Never use J1 and J2 terminals to program or read MCUs in-circuit. This programmer applies a high voltage to program the MCUs, and in-circuit programming may damage the circuit board or programmer. 
+**Warning:** Never use _J1_ and _J2_ terminals to program or read MCUs in-circuit. This programmer applies a high voltage to program the MCUs, and in-circuit programming may damage the circuit board or programmer. 
