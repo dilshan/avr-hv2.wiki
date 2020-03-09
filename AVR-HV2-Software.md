@@ -45,3 +45,11 @@ The firmware version of the programmer can be obtained by pressing the "Programm
       Version: 01.00.00
 
 ## Reading the chip signature
+
+To read the chip signature, press the "Chip Signature" button. The signature obtained from the chip is presented on the log section and configuration sections of the UI. 
+
+      Connecting with the AVR High Voltage Programmer...
+      Received acknowledgement from the programmer
+      Chip signature: 1e9403 - ATmega16A
+
+For the known chips the configuration profile is automatically loaded into the system. 
