@@ -16,7 +16,7 @@ When attaching the AVR MCUs, always connect **only one chip to the programmer**.
 
 ## Data and control terminals
 
-These external connections can be used to program the AVR MCUs with different packaging. 
+These external connections can be used to program the AVR MCUs with different packaging or in different locations. 
 
 _J1_ - Data terminal (_2_), is an 8bit bidirectional data bus and this bus is denoted as _DATA_ in datasheets.
 
