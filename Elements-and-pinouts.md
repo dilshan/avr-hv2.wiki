@@ -22,7 +22,7 @@ _J1_ - Data terminal (_2_), is an 8bit bidirectional data bus and this bus is de
 
 _J2_ - Control terminal (_4_), contains I/O pins which are used for high voltage parallel programming. 
 
-For example, if you plan to program the ATmega32 externally, then the wiring arrangement from _J1_ (_2_) and _J2_ (_4_) terminals must be similar to this:
+For example, to program the ATmega32 externally, the wiring arrangement from _J1_ and _J2_ terminals must be similar to this:
 
 **Wiring layout:**
 
@@ -31,3 +31,5 @@ For example, if you plan to program the ATmega32 externally, then the wiring arr
 **Breadboard view:**
 
 ![HV2 breadboard layout](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-wiring_bb2.jpg)
+
+**Warning:** Never use J1 and J2 terminals to program or read MCUs in-circuit. This programmer applies a high voltage to program the MCUs and in-circuit programming may damage the circuit board or programmer. 
