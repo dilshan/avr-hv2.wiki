@@ -35,7 +35,7 @@ _J2_ - Control terminal (_4_), contains I/O pins which are used for high voltage
 - **XA0** : XTAL Action Bit 0
 - **XTAL1** : Clock input.
 - **RESET** : +12V programming supply voltage.
-- ***GND** : Ground.
+- **GND** : Ground.
 
 For example, to program the ATmega32 externally, the wiring arrangement from _J1_ and _J2_ terminals must be similar to this:
 
