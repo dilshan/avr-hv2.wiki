@@ -24,6 +24,19 @@ _J2_ - Control terminal (_4_), contains I/O pins which are used for high voltage
 
 ![J2 terminal](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/hv2-terminal2.svg)
 
+- **VCC / AVCC** : +5V supply voltage. Attach all _VCC_ and _AVCC_ terminals of MCU into this pin.
+- **RDY / BSY** : Notify device busy status.
+- **OE** : Output enable (Active low).
+- **WR** : Write pulse (Active low).
+- **BS1** : Byte select 1.
+- **BS2** : Byte select 2.
+- **PAGEL** : Flash memory and EEPROM data page load.
+- **XA1** : XTAL Action Bit 1
+- **XA0** : XTAL Action Bit 0
+- **XTAL1** : Clock input.
+- **RESET** : +12V programming supply voltage.
+- ***GND** : Ground.
+
 For example, to program the ATmega32 externally, the wiring arrangement from _J1_ and _J2_ terminals must be similar to this:
 
 **Wiring layout:**
