@@ -15,3 +15,9 @@ Lazarus IDE version 2.0.0 or newer version is required to compile the AVR-HV2 dr
 The source codes and the Lazarus packages are available in the above stated GitHub repositories. 
 
 After installing the above components, AVR-HV2 compilation is straightforward and may not need any configuration changes. To reduce the size of the executable, always build the AVR-HV2 in _release_ mode.
+
+## Compiling the firmware
+
+To build the AVR-HV2 firmware, use the newest version of [Arduino IDE](https://www.arduino.cc/en/main/software) and lso, make sure to select "_Arduino / Genuino Mega or Mega 2560_" as a target board. 
+
+Before transfer the firmware, removes any AVR MCUs attached to the programmer and disconnects the +12V power source from the Arduino board. 
