@@ -2,7 +2,7 @@ AVR-HV2 Software can be used to read, write MCU memories, change configuration b
 
 To avoid permission issues, in the Linux platform, make sure to execute this software with superuser privileges. 
 
-![AVR-HV2 software](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-software.jpg)
+![AVR-HV2 software](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-software-1.jpg)
 
 ## Connect and disconnect the programmer
 
@@ -54,4 +54,4 @@ To read the chip signature, press the "Chip Signature" button. The signature obt
 
 For the [known chips](https://github.com/dilshan/avr-hv2/blob/master/driver/hvprog2/bin/avr-profile.conf) the configuration profile is automatically loaded into the system. 
 
-![Configuration section](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-software-config.jpg)
+![Configuration section](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-software-config-1.jpg)
