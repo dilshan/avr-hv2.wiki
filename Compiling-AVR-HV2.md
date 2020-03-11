@@ -14,4 +14,4 @@ Lazarus IDE version 2.0.0 or newer version is required to compile the AVR-HV2 dr
 
 The source codes and the Lazarus packages are available in the above stated GitHub repositories. 
 
-After installing the above components, AVR-HV2 compilation is straightforward and may not need any configuration changes. To reduce the size of the executable, always build the AVR-HV2 in _release mode_.
+After installing the above components, AVR-HV2 compilation is straightforward and may not need any configuration changes. To reduce the size of the executable, always build the AVR-HV2 in _release_ mode.
