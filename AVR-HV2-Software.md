@@ -55,3 +55,7 @@ To read the chip signature, press the "Chip Signature" button. The signature obt
 For the [known chips](https://github.com/dilshan/avr-hv2/blob/master/driver/hvprog2/bin/avr-profile.conf) the configuration profile is automatically loaded into the system. 
 
 ![Configuration section](https://raw.githubusercontent.com/wiki/dilshan/avr-hv2/images/avr-hv2-software-config-1.jpg)
+
+## Reading the calibration byte
+
+The action associated with the "_Read Calibration Byte_" button can use to obtain the calibration byte value from the AVR MCU. The acquired value is displayed in the log section of the AVR-HV2.
