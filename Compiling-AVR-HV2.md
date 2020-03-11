@@ -6,3 +6,10 @@ For the compilation the recommended version of operating systems are:
 - Window 8.1 or newer version
 
 ## Compiling the AVR-HV2 driver software
+
+Lazarus IDE version 2.0.0 or newer version is required to compile the AVR-HV2 driver application. Before compiling the AVR-HV2 driver, the Lazarus IDE is necessary to build with the following packages:
+
+- LazSerial - [https://github.com/JurassicPork/TLazSerial](https://github.com/JurassicPork/TLazSerial)
+- [KControls](https://wiki.freepascal.org/KControls) - [https://github.com/kryslt/KControls](https://github.com/kryslt/KControls/)
+
+The source codes and the Lazarus packages are available in the above stated GitHub repositories. 
