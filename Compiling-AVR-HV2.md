@@ -7,7 +7,7 @@ For the compilation the recommended version of operating systems are:
 
 ## Compiling the AVR-HV2 driver software
 
-Lazarus IDE version 2.0.0 or newer version is required to compile the AVR-HV2 driver application. Before compiling the AVR-HV2 driver, the Lazarus IDE is necessary to build with the following packages:
+[Lazarus IDE](https://www.lazarus-ide.org/) version 2.0.0 or newer version is required to compile the AVR-HV2 driver application. Before compiling the AVR-HV2 driver, the Lazarus IDE is necessary to build with the following packages:
 
 - LazSerial - [https://github.com/JurassicPork/TLazSerial](https://github.com/JurassicPork/TLazSerial)
 - [KControls](https://wiki.freepascal.org/KControls) - [https://github.com/kryslt/KControls](https://github.com/kryslt/KControls/)
@@ -18,6 +18,6 @@ After installing the above components, AVR-HV2 compilation is straightforward an
 
 ## Compiling the firmware
 
-To build the AVR-HV2 firmware, use the newest version of [Arduino IDE](https://www.arduino.cc/en/main/software) and lso, make sure to select "_Arduino / Genuino Mega or Mega 2560_" as a target board. 
+To build the AVR-HV2 firmware, use the newest version of [Arduino IDE](https://www.arduino.cc/en/main/software) and also, make sure to select "_Arduino / Genuino Mega or Mega 2560_" as a target board. 
 
 Before transfer the firmware, removes any AVR MCUs attached to the programmer and disconnects the +12V power source from the Arduino board. 
