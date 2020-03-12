@@ -124,6 +124,13 @@ The verification functionality provided in the AVR-HV2 is helpful to match MCU f
 
 To start the flash memory verification, set the chip profile from the configuration section and press the "_Verify Flash Memory_" button. 
 
+      Connecting with the AVR High Voltage Programmer...
+      Received acknowledgement from the programmer
+      Chip signature: 1e9403 - ATmega16A
+      Finished reading flash memory
+      Start verifying memory content...
+      Verification successful
+
 ## Reading the EEPROM
 
 To get the content of the EEPROM, press the "_Read EEPROM_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
@@ -143,6 +150,16 @@ If EEPROM of the MCU is not clear, reset the EESAVE fuse and perform a [chip era
 The verification functionality provided in the AVR-HV2 is helpful to match MCU EEPROM with a supplied data file. This operation examines each bit of the memory with the supplied data file and reports the first 10 mismatches in the log section.
 
 To start the EEPROM verification, set the chip profile from the configuration section and press the "_Verify EEPROM_" button. 
+
+      Connecting with the AVR High Voltage Programmer...
+      Received acknowledgement from the programmer
+      Chip signature: 1e9403 - ATmega16A
+      Start reading EEPROM...
+      Finished reading EEPROM
+      Start verfying EEPROM...
+      Finished reading EEPROM
+      Start verifying memory content...
+      Verification successful
 
 ## Save memory data into files
 
