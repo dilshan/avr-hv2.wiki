@@ -126,6 +126,12 @@ After the content and chip profile are set, press the "_Write EEPROM_" button to
 
 If EEPROM of the MCU is not clear, reset the EESAVE fuse and perform a chip erase using the "_Erase Chip_" button.
 
+## Verify the EEPROM
+
+The verification functionality provided in the AVR-HV2 is helpful to match MCU EEPROM with a supplied data file. This operation examines each bit of the memory with the supplied data file and reports the first 10 mismatches in the log section.
+
+To start the EEPROM verification, set the chip profile from the configuration section and press the "_Verify EEPROM_" button. 
+
 ## Save memory data into files
 
 To save flash or EEPROM data, press "_Save Flash Memory_" or "_Save EEPROM_" buttons in the relevant section. This operation saves captured memory content as Intel hexadecimal object file format. 
