@@ -69,7 +69,7 @@ To get the AVR MCU fuse values, press the "Read Fuse Bytes" button. This operati
 - Extended fuse byte
 - Lock fuse byte
 
-**Note:** Ignore the value of extended fuse byte if it is not available in the target MCU.
+**Note:** Ignore the value of _extended fuse byte_ if it is not available in the target MCU.
 
 ## Changing the fuse bytes
 
