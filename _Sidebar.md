@@ -2,7 +2,7 @@
 - [Printed circuit board](https://github.com/dilshan/avr-hv2/wiki/Printed-circuit-board)
 - [Soldering and assembling](https://github.com/dilshan/avr-hv2/wiki/Soldering-and-assembling)
 - [Elements and pinouts](https://github.com/dilshan/avr-hv2/wiki/Elements-and-pinouts)
-- [AVR HV2 Software](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
+- [AVR HV2 Software](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software)
 - [Compiling AVR HV2](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
 - [Schematic](https://github.com/dilshan/avr-hv2/blob/master/design/avr-hv2-schematic.pdf)
 - [License](https://github.com/dilshan/avr-hv2/wiki/Licenses)
