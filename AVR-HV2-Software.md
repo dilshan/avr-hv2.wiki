@@ -105,3 +105,9 @@ The accurate value of the _EEPROM memory page size_ and _number of EEPROM memory
 ## Save memory data into files
 
 To save flash or EEPROM data, press "_Save Flash Memory_" or "_Save EEPROM_" buttons in the relevant section. This operation saves captured memory content as Intel hexadecimal object file format. 
+
+## Loading memory content from files
+
+AVR-HV2 supports importing flash memory or EEPROM content from Intel hexadecimal object files. To import contents, press "_Load Flash Memory_" or "_Load EEPROM_" buttons. 
+
+During this operation, the existing flash/EEPROM buffer of the AVR-HV2 got overwrite with the file data. 
