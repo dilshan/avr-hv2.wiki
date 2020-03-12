@@ -95,3 +95,9 @@ If _EESAVE_ fuse is programmed, then the content of the EEPROM is not erased wit
 To get the content of the flash memory, press the "_Read Flash Memory_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
 
 The accurate value of the _flash memory page size_ and _number of flash memory pages_ are essential to the success of this operation.
+
+## Reading the EEPROM
+
+To get the content of the EEPROM, press the "_Read EEPROM_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
+
+The accurate value of the _EEPROM memory page size_ and _number of EEPROM memory pages_ are essential to the success of this operation. 
