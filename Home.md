@@ -23,3 +23,5 @@ All the content of this document is licensed under a [Creative Commons Attributi
   - [Save memory data into files](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#save-memory-data-into-files)
   - [Loading memory content from files](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#loading-memory-content-from-files)
 - [Compiling AVR HV2](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
+  - [Compiling the AVR-HV2 driver software](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2#compiling-the-avr-hv2-driver-software)
+  - [Compiling the firmware](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2#compiling-the-firmware)
