@@ -60,6 +60,10 @@ For the [known chips](https://github.com/dilshan/avr-hv2/blob/master/driver/hvpr
 
 The action associated with the "_Read Calibration Byte_" button can use to obtain the calibration byte value from the AVR MCU. The acquired value is displayed in the log section of the AVR-HV2.
 
+## Reading the fuse values
+
+To get the AVR MCU fuse values, press the "Read Fuse Bytes" button. This operation reads the values of the following fuses and updates both the log and configuration section of the AVR-HV2.
+
 ## Changing the fuse bytes
 
 AVR-HV2 programmer can use to update the following fuse values of the AVR MCUs:
