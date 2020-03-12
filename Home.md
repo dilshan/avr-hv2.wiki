@@ -1,3 +1,25 @@
 This document contains all the details of the AVR-HV2 programmer, which including assembly details, firmware uploading, compilation, and usage instructions.
 
 All the content of this document is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+- [Bill of materials](https://github.com/dilshan/avr-hv2/wiki/Bill-of-materials)
+- [Printed circuit board](https://github.com/dilshan/avr-hv2/wiki/Printed-circuit-board)
+- [Soldering and assembling](https://github.com/dilshan/avr-hv2/wiki/Soldering-and-assembling)
+- [Elements and pinouts](https://github.com/dilshan/avr-hv2/wiki/Elements-and-pinouts)
+- [AVR HV2 Software](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
+  - [Connect and disconnect the programmer](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#connect-and-disconnect-the-programmer)
+  - [Getting the firmware version](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#getting-the-firmware-version)
+  - [Reading the chip signature](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-chip-signature)
+  - [Reading the calibration byte](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-calibration-byte)
+  - [Reading the fuse values](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-fuse-values)
+  - [Changing the fuse bytes](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#changing-the-fuse-bytes)
+  - [Erasing the content](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#erasing-the-content)
+  - [Reading the flash memory](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-flash-memory)
+  - [Programming the flash memory](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#programming-the-flash-memory)
+  - [Verify the flash memory](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#verify-the-flash-memory)
+  - [Reading the EEPROM](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-eeprom)
+  - [Programming the EEPROM](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#programming-the-eeprom)
+  - [Verify the EEPROM](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#verify-the-eeprom)
+  - [Save memory data into files](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#save-memory-data-into-files)
+  - [Loading memory content from files](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#loading-memory-content-from-files)
+- [Compiling AVR HV2](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
