@@ -106,6 +106,12 @@ The duration of the programming process depends on the length of the content and
 
 If flash memory of the MCU is not clear, always erase the chip using the "_Erase Chip_" command. 
 
+## Verify the flash memory 
+
+The verification functionality provided in the AVR-HV2 is helpful to match MCU flash memory with a supplied data file. This operation examines each bit of the memory with the supplied data file and reports the first 10 mismatches in the log section.
+
+To start the flash memory verification, set the chip profile from the configuration section and press the "_Verify Flash Memory_" button. 
+
 ## Reading the EEPROM
 
 To get the content of the EEPROM, press the "_Read EEPROM_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
