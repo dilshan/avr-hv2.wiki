@@ -101,3 +101,7 @@ The accurate value of the _flash memory page size_ and _number of flash memory p
 To get the content of the EEPROM, press the "_Read EEPROM_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
 
 The accurate value of the _EEPROM memory page size_ and _number of EEPROM memory pages_ are essential to the success of this operation. 
+
+## Save memory data into files
+
+To save flash or EEPROM data, press "_Save Flash Memory_" or "_Save EEPROM_" buttons in the relevant section. This operation saves captured memory content as Intel hexadecimal object file format. 
