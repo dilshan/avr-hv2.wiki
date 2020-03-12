@@ -96,6 +96,16 @@ To get the content of the flash memory, press the "_Read Flash Memory_" button. 
 
 The accurate value of the _flash memory page size_ and _number of flash memory pages_ are essential to the success of this operation.
 
+## Programming the flash memory
+
+To write content into flash memory, first, fill the content into AVR-HV2 buffer by press the "_Load Flash Memory_" button. 
+
+After the content and chip profile are set, press the "_Write Flash Memory_" button to start the programming process. 
+
+The duration of the programming process depends on the length of the content and the speed of the MCU write operation. Comparatively, the write operations are slow in AVR-HV2 and its current writing status is displyed on the progress bar located at the bottom of the window.
+
+If flash memory of the MCU is not clear, always erase the chip using the "_Erase Chip_" command. 
+
 ## Reading the EEPROM
 
 To get the content of the EEPROM, press the "_Read EEPROM_" button. Before executing this operation, make to select the appropriate chip profile from the configuration section of the UI. 
