@@ -118,6 +118,14 @@ To get the content of the EEPROM, press the "_Read EEPROM_" button. Before execu
 
 The accurate value of the _EEPROM memory page size_ and _number of EEPROM memory pages_ are essential to the success of this operation. 
 
+## Programming the EEPROM
+
+To write content into EEPROM, first, fill the content into AVR-HV2 buffer by press the "_Load EEPROM_" button. 
+
+After the content and chip profile are set, press the "_Write EEPROM_" button to start the programming process. 
+
+If EEPROM of the MCU is not clear, reset the EESAVE fuse and perform a chip erase using the "_Erase Chip_" button.
+
 ## Save memory data into files
 
 To save flash or EEPROM data, press "_Save Flash Memory_" or "_Save EEPROM_" buttons in the relevant section. This operation saves captured memory content as Intel hexadecimal object file format. 
