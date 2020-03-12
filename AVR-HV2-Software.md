@@ -110,7 +110,7 @@ The accurate value of the _flash memory page size_ and _number of flash memory p
 
 ## Programming the flash memory
 
-To write content into flash memory, first, fill the content into AVR-HV2 buffer by press the "_Load Flash Memory_" button. 
+To write content into flash memory, first, [fill the content](#loading-memory-content-from-files) into AVR-HV2 buffer by press the "_Load Flash Memory_" button. 
 
 After the content and chip profile are set, press the "_Write Flash Memory_" button to start the programming process. 
 
@@ -132,7 +132,7 @@ The accurate value of the _EEPROM memory page size_ and _number of EEPROM memory
 
 ## Programming the EEPROM
 
-To write content into EEPROM, first, fill the content into AVR-HV2 buffer by press the "_Load EEPROM_" button. 
+To write content into EEPROM, first, [fill the content](#loading-memory-content-from-files) into AVR-HV2 buffer by press the "_Load EEPROM_" button. 
 
 After the content and chip profile are set, press the "_Write EEPROM_" button to start the programming process. 
 
