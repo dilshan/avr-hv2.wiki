@@ -64,6 +64,13 @@ The action associated with the "_Read Calibration Byte_" button can use to obtai
 
 To get the AVR MCU fuse values, press the "Read Fuse Bytes" button. This operation reads the values of the following fuses and updates both the log and configuration section of the AVR-HV2.
 
+- Low fuse byte
+- High fuse byte
+- Extended fuse byte
+- Lock fuse byte
+
+**Note:** Ignore the value of extended fuse byte if it is not available in the target MCU.
+
 ## Changing the fuse bytes
 
 AVR-HV2 programmer can use to update the following fuse values of the AVR MCUs:
