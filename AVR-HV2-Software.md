@@ -88,4 +88,4 @@ To update the fuse bytes, first, change the values of the corresponding fuses in
 
 Press the "_Erase Chip_" button to erase the content of the flash memory and EEPROM. During this operation, the values of the fuse bits are not going to reset. In most of the MCUs, the lock bit values are changed after the successful erase operation.
 
-If _EESAVE_ Fuse is programmed, then the content of the EEPROM is not erased with this operation. For more details refer to the MCU datasheet.
+If _EESAVE_ fuse is programmed, then the content of the EEPROM is not erased with this operation. For more details refer to the MCU datasheet.
