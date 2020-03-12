@@ -116,7 +116,7 @@ After the content and chip profile are set, press the "_Write Flash Memory_" but
 
 The duration of the programming process depends on the length of the content and the speed of the MCU write operation. Comparatively, the write operations are slow in AVR-HV2 and its current writing status is displyed on the progress bar located at the bottom of the window.
 
-If flash memory of the MCU is not clear, always erase the chip using the "_Erase Chip_" command. 
+If flash memory of the MCU is not clear, always [erase the chip](#erasing-the-content) using the "_Erase Chip_" command. 
 
 ## Verify the flash memory 
 
@@ -136,7 +136,7 @@ To write content into EEPROM, first, [fill the content](#loading-memory-content-
 
 After the content and chip profile are set, press the "_Write EEPROM_" button to start the programming process. 
 
-If EEPROM of the MCU is not clear, reset the EESAVE fuse and perform a chip erase using the "_Erase Chip_" button.
+If EEPROM of the MCU is not clear, reset the EESAVE fuse and perform a [chip erase](#erasing-the-content) using the "_Erase Chip_" button.
 
 ## Verify the EEPROM
 
