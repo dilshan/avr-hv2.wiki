@@ -46,7 +46,7 @@ The firmware version of the programmer can be obtained by pressing the "Programm
 
 ## Reading the chip signature
 
-To read the chip signature, press the "Chip Signature" button. The signature obtained from the chip is presented on the log section and configuration sections of the UI. 
+To read the chip signature, press the "_Chip Signature_" button. The signature obtained from the chip is presented on the log section and configuration sections of the UI. 
 
       Connecting with the AVR High Voltage Programmer...
       Received acknowledgement from the programmer
@@ -62,7 +62,7 @@ The action associated with the "_Read Calibration Byte_" button can use to obtai
 
 ## Reading the fuse values
 
-To get the AVR MCU fuse values, press the "Read Fuse Bytes" button. This operation reads the values of the following fuses and updates both the log and configuration section of the AVR-HV2.
+To get the AVR MCU fuse values, press the "_Read Fuse Bytes_" button. This operation reads the values of the following fuses and updates both the log and configuration section of the AVR-HV2.
 
 - Low fuse byte
 - High fuse byte
@@ -84,3 +84,8 @@ With the current version of AVR-HV2 software, the user can update an individual 
 
 To update the fuse bytes, first, change the values of the corresponding fuses in the configuration tab. As a next step, mark fuse checkboxes that need to update and press the "_Write Fuse Bytes_" button.
 
+## Erasing the content
+
+Press the "_Erase Chip_" button to erase the content of the flash memory and EEPROM. During this operation, the values of the fuse bits are not going to reset. In most of the MCUs, the lock bit values are changed after the successful erase operation.
+
+If _EESAVE_ Fuse is programmed, then the content of the EEPROM is not erased with this operation. For more details refer to the MCU datasheet.
