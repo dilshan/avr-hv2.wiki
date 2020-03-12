@@ -6,7 +6,7 @@ All the content of this document is licensed under a [Creative Commons Attributi
 - [Printed circuit board](https://github.com/dilshan/avr-hv2/wiki/Printed-circuit-board)
 - [Soldering and assembling](https://github.com/dilshan/avr-hv2/wiki/Soldering-and-assembling)
 - [Elements and pinouts](https://github.com/dilshan/avr-hv2/wiki/Elements-and-pinouts)
-- [AVR HV2 Software](https://github.com/dilshan/avr-hv2/wiki/Compiling-AVR-HV2)
+- [AVR HV2 Software](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software)
   - [Connect and disconnect the programmer](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#connect-and-disconnect-the-programmer)
   - [Getting the firmware version](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#getting-the-firmware-version)
   - [Reading the chip signature](https://github.com/dilshan/avr-hv2/wiki/AVR-HV2-Software#reading-the-chip-signature)
